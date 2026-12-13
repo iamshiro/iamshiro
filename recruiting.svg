@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="180" viewBox="0 0 840 180">
+  <title>recruiting_service — мой диплом в колледже и первая попытка в Django</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".3">
+      <stop stop-color="#161931"/><stop offset=".65" stop-color="#232547"/><stop offset="1" stop-color="#493153"/>
+    </linearGradient>
+    <radialGradient id="paper" cx=".46" cy=".66" r=".7">
+      <stop stop-color="#fff5be"/><stop offset=".44" stop-color="#ffbc78"/><stop offset=".82" stop-color="#fb685f"/><stop offset="1" stop-color="#b73954"/>
+    </radialGradient>
+    <pattern id="waves" width="60" height="30" patternUnits="userSpaceOnUse">
+      <path d="M0 30a30 30 0 0 1 60 0M6 30a24 24 0 0 1 48 0M12 30a18 18 0 0 1 36 0M18 30a12 12 0 0 1 24 0M24 30a6 6 0 0 1 12 0" fill="none" stroke="#e2bbff" stroke-width="1.3"/>
+    </pattern>
+    <g id="lamp">
+      <path d="M0 82v20" stroke="#ffb16e" stroke-width="2"/>
+      <path fill="#f37164" d="M0 96l-5 18h10z"/>
+      <rect x="-32" y="5" width="64" height="78" rx="29" fill="url(#paper)"/>
+      <path d="M-23 15Q0 21 23 15M-29 24Q0 31 29 24M-32 34Q0 41 32 34M-32 44Q0 51 32 44M-32 54Q0 61 32 54M-30 64Q0 71 30 64M-23 74Q0 80 23 74" fill="none" stroke="#a53146" opacity=".48" stroke-width="1.5"/>
+      <path d="M-14 5h28M-14 82h28" stroke="#281d37" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <clipPath id="frame"><rect width="840" height="180" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="840" height="180" fill="url(#sky)"/>
+    <path d="M475 180Q610 144 697 154T840 115V180Z" fill="url(#waves)" opacity=".27"/>
+    <path d="M490 -8Q674 104 860 -14M595 34v5M676 44v5M778 29v5" fill="none" stroke="#c08383" stroke-width="2"/>
+    <use xlink:href="#lamp" transform="translate(595 36) scale(.5)"/>
+    <use xlink:href="#lamp" transform="translate(676 46) scale(.9)"/>
+    <use xlink:href="#lamp" transform="translate(778 32) scale(.67)"/>
+    <path fill="#ffdb9e" d="M548 74l2 7 6 2-6 2-2 7-2-7-6-2 6-2zM735 102l2 8 6 2-6 2-2 8-2-8-6-2 6-2z"/>
+    <g fill="#ffc899"><circle cx="625" cy="122" r="2"/><circle cx="804" cy="92" r="2"/><circle cx="711" cy="21" r="2"/><circle cx="573" cy="110" r="2"/></g>
+    <g font-family="Arial, sans-serif">
+      <text x="34" y="42" font-size="16" letter-spacing="3" font-weight="bold" fill="#ffb498">ДИПЛОМ · КОЛЛЕДЖ</text>
+      <text x="32" y="94" font-size="42" font-weight="bold" fill="#fff1db">recruiting_service ↗</text>
+      <text x="34" y="128" font-size="21" fill="#e1dcf8">Сервис для подбора сотрудников.</text>
+      <text x="34" y="155" font-size="21" fill="#e1dcf8">Моя первая попытка в Django.</text>
+    </g>
+  </g>
+</svg>
