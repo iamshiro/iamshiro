@@ -33,4 +33,4 @@
 
 </details>
 
-<p align="center"><img src="./snake.svg" width="100%" alt="Змейка на снимке календаря GitHub" /></p>
+<p align="center"><img src="./snake-grid-v2.svg" width="100%" alt="Змейка на снимке календаря GitHub" /></p>
