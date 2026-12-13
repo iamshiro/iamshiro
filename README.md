@@ -1,16 +1,15 @@
-## Hi there 👋
+<p align="center">
+  <img src="./shiro-banner.png" alt="iamshiro — ГПТ, сделай быстро и без багов. Широ и фонарь в виде золотой рыбки на ночном фестивале" width="100%" />
+</p>
 
-<!--
-**iamshiro/iamshiro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### йо, я Юра 👋
 
-Here are some ideas to get you started:
+Сейчас вайбкожу чисто по фану. Обычно всё начинается с «а прикольно было бы сделать такую штуку…»
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+А потом уже три часа ночи, штука работает, и мы с ГПТ и Гемиги выбираем ей шрифт.
+
+### с чего всё началось 🐣
+
+[**recruiting_service**](https://github.com/iamshiro/recruiting_service) — мой дипломный проект в колледже и первая попытка в Django. Делал сервис для подбора сотрудников, а заодно пытался понять, как вообще работает Django 🙃
+
+[Что я ещё навайбкодил →](https://github.com/iamshiro?tab=repositories)
