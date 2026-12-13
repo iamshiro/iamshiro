@@ -10,9 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/iamshiro/recruiting_service"><img src="./recruiting.svg" width="100%" alt="Открыть recruiting_service — сервис для подбора сотрудников, мой диплом в колледже и первая попытка в Django" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/iamshiro?tab=repositories"><b>что я ещё навайбкодил ↗</b></a>
+  <a href="https://github.com/iamshiro?tab=repositories"><b>что я навайбкодил ↗</b></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/iamshiro/recruiting_service">мой первый проект на Django</a>
 </p>
