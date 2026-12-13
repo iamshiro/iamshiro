@@ -6,7 +6,7 @@
 
 <p align="center">
   <code>LVL ???</code> &nbsp; Квест ‧ сделать красиво<br>
-  <sub>В пати со мной — ГПТ, Gemini и Claude</sub>
+  <sub>В пати со мной — GPT и Gemini <s>и Claude<s></sub>
 </p>
 
 <p align="center">
