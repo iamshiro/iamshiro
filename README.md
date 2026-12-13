@@ -5,7 +5,15 @@
 <h3 align="center">йо 👋 вайбкожу чисто по фану</h3>
 
 <p align="center">
-  <img src="./player.svg" width="100%" alt="iamshiro · вайбкодер. Промпты 100%, чтение кода 30%, выбор шрифта 100%, сон 0%. Квест — сделать красиво. В пати ГПТ, Gemini и Claude. Змейка на календаре GitHub." />
+  <code>LVL ???</code> &nbsp; Квест ‧ сделать красиво<br>
+  <sub>В пати со мной — ГПТ, Gemini и Claude</sub>
+</p>
+
+<p align="center">
+  <samp>Промпты&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ██████████ 100%<br>
+  Чтение кода&nbsp;&nbsp; ███░░░░░░░ &nbsp;30%<br>
+  Выбор шрифта&nbsp; ██████████ 100%<br>
+  Сон&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ░░░░░░░░░░ &nbsp;&nbsp;0%</samp>
 </p>
 
 <p align="center">
@@ -24,3 +32,5 @@
 <code>03:01</code> вернули первый.
 
 </details>
+
+<p align="center"><img src="./snake.svg" width="100%" alt="Змейка на снимке календаря GitHub" /></p>
